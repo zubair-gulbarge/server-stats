@@ -21,5 +21,5 @@ A simple and lightweight Bash script to instantly analyze and display basic serv
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/server-stats.git](https://github.com/yourusername/server-stats.git)
+   git clone [https://github.com/zubair-gulbarge/server-stats.git](https://github.com/zubair-gulbarge/server-stats.git)
    cd server-stats
